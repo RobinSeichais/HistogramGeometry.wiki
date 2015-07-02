@@ -6,12 +6,15 @@ Considering each color as a point in space (in [0; 255]^3), it performs a rotati
 Here are 3 examples :
 
 Rotation around the Blue axis:
+
 ![Rotation against the Blue axis](https://raw.githubusercontent.com/RobinSeichais/HistogramGeometry/master/rotB.gif)
 
 Rotation around the Red axis:
+
 ![Rotation against the Red axis](https://raw.githubusercontent.com/RobinSeichais/HistogramGeometry/master/rotR.gif)
 
 Rotation around the Green axis:
+
 ![Rotation against the Green axis](https://raw.githubusercontent.com/RobinSeichais/HistogramGeometry/master/rotG.gif)
 
 Well that's it for now, but I have other ideas.
